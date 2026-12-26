@@ -1,0 +1,116 @@
+Package: enigma2-plugin-extensions-epgimport
+Version: 1:1.0+git284+2ca67a40+2ca67a42aa-r0.opentr1
+Description: enigma2-plugin-extensions-epgimport version 1.0+git-r0.opentr1
+ Imports XMLTV and epg.dat files into the EPG cache of enigma2
+Section: base
+Priority: optional
+Maintainer: OpenPLi team
+License: GPL-2.0-only
+Architecture: mips32el
+OE: enigma2-plugin-extensions-epgimport
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: libc6 (>= 2.43+git0+124e9adcd4), python3-compression, python3-core, python3-pkgutil, python3-pyopenssl, python3-service-identity, python3-shell, python3-six, python3-treq
+Recommends: enigma2-plugin-extensions-epgimport-sources
+Replaces: enigma2-plugin-extensions-xmltvimport
+Conflicts: enigma2-plugin-extensions-xmltvimport
+Source: enigma2-plugin-extensions-epgimport.bb
+Filename: enigma2-plugin-extensions-epgimport_1.0+git284+2ca67a40+2ca67a42aa-r0.opentr1_mips32el.ipk
+Size: 123948
+MD5Sum: 161e85d3947862efb90b499b23260777
+SHA256sum: 164f986b7663dfd6f043e925cab88cd2decf564393bb660534fcda8e18da2a22
+
+Package: openpli-bootlogo
+Version: 1:20261226-r0.opentr1
+Description: openpli-bootlogo version 1.0-r0.opentr1
+ OpenPLi bootlogo
+Section: base
+Priority: required
+Maintainer: PLi team
+License: CC-BY-NC-ND-4.0
+Architecture: mips32el
+OE: openpli-bootlogo
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: showiframe
+Recommends: update-rc.d
+Source: openpli-bootlogo.bb
+Filename: openpli-bootlogo_20261226-r0.opentr1_mips32el.ipk
+Size: 81634
+MD5Sum: 54208fa4371e732ebbe3fc1c9730999d
+SHA256sum: 069ca5042bd352d2017e3d8159c70ad24410971146308159ac6a0a2f01588a17
+
+Package: python3-multiprocessing
+Version: 3.14.10-r0
+Description: Python multiprocessing support
+ Python is a programming language that lets you work more quickly and
+ integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: OpenTR Team
+License: PSF-2.0
+Architecture: mips32el
+OE: python3
+Homepage: http://www.python.org
+Depends: libc6 (>= 2.43+git0+124e9adcd4), python3-core, python3-crypt, python3-ctypes, python3-io, python3-math, python3-mmap, python3-netclient, python3-pickle, python3-threading
+Source: python3_3.14.10.bb
+Filename: python3-multiprocessing_3.14.10-r0_mips32el.ipk
+Size: 165536
+MD5Sum: b2c17dff18613bada0b1cc983e3674e4
+SHA256sum: 7f13dec8f09aa69563b864a6491c103c471391b4d3baf902b2c151f4f67c42d9
+
+Package: python3-sqlite3
+Version: 3.14.10-r0
+Description: Python Sqlite3 database support
+ Python is a programming language that lets you work more quickly and
+ integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: OpenTR Team
+License: PSF-2.0
+Architecture: mips32el
+OE: python3
+Homepage: http://www.python.org
+Depends: libc6 (>= 2.43+git0+124e9adcd4), libsqlite3-0 (>= 3.51.3), python3-core, python3-datetime
+Source: python3_3.14.10.bb
+Filename: python3-sqlite3_3.14.10-r0_mips32el.ipk
+Size: 50244
+MD5Sum: c446ab0e6d9b546f212d84952feb5cbe
+SHA256sum: a98291725258b677a8549d64c52855762c2ad9e90e41ce1f6b047087df18fbd6
+
+Package: python3-xmlrpc
+Version: 3.14.10-r0
+Description: Python XML-RPC support
+ Python is a programming language that lets you work more quickly and
+ integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: OpenTR Team
+License: PSF-2.0
+Architecture: mips32el
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-compression, python3-core, python3-datetime, python3-email, python3-html, python3-io, python3-mime, python3-netclient, python3-netserver, python3-numbers, python3-pydoc, python3-stringold, python3-xml
+Source: python3_3.14.10.bb
+Filename: python3-xmlrpc_3.14.10-r0_mips32el.ipk
+Size: 35172
+MD5Sum: 2306adc51fbb8c17d64b13bcc0fbde01
+SHA256sum: b732831a8ac28a6048cb7166eb7eceb051bbf50b7e309ad10edae298cde76a30
+
+Package: python3-zoneinfo
+Version: 3.14.10-r0
+Description: IANA time zone support
+ Python is a programming language that lets you work more quickly and
+ integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: OpenTR Team
+License: PSF-2.0
+Architecture: mips32el
+OE: python3
+Homepage: http://www.python.org
+Depends: libc6 (>= 2.43+git0+124e9adcd4), python3-core, python3-datetime
+Source: python3_3.14.10.bb
+Filename: python3-zoneinfo_3.14.10-r0_mips32el.ipk
+Size: 36116
+MD5Sum: 218fc1ef8ed766732585c7273a85a160
+SHA256sum: 2c5068f7ae1fe420b229850b5857c7e90f190f8dadaca794723737db0f1afb45
+

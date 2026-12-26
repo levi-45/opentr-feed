@@ -1,0 +1,116 @@
+Package: enigma2-plugin-extensions-epgimport
+Version: 1:1.0+git284+2ca67a40+2ca67a42aa-r0.opentr1
+Description: enigma2-plugin-extensions-epgimport version 1.0+git-r0.opentr1
+ Imports XMLTV and epg.dat files into the EPG cache of enigma2
+Section: base
+Priority: optional
+Maintainer: OpenPLi team
+License: GPL-2.0-only
+Architecture: armv7vehf-neon-vfpv4
+OE: enigma2-plugin-extensions-epgimport
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: libc6 (>= 2.43+git0+124e9adcd4), python3-compression, python3-core, python3-pkgutil, python3-pyopenssl, python3-service-identity, python3-shell, python3-six, python3-treq
+Recommends: enigma2-plugin-extensions-epgimport-sources
+Replaces: enigma2-plugin-extensions-xmltvimport
+Conflicts: enigma2-plugin-extensions-xmltvimport
+Source: enigma2-plugin-extensions-epgimport.bb
+Filename: enigma2-plugin-extensions-epgimport_1.0+git284+2ca67a40+2ca67a42aa-r0.opentr1_armv7vehf-neon-vfpv4.ipk
+Size: 123350
+MD5Sum: 427a81389b3514cd4503810e22da2e6a
+SHA256sum: 4912dc62e5bf507bea3840e6a3278114ac23065bd0cd22a7c4702bca1e4cb216
+
+Package: openpli-bootlogo
+Version: 1:20261226-r0.opentr1
+Description: openpli-bootlogo version 1.0-r0.opentr1
+ OpenPLi bootlogo
+Section: base
+Priority: required
+Maintainer: PLi team
+License: CC-BY-NC-ND-4.0
+Architecture: armv7vehf-neon-vfpv4
+OE: openpli-bootlogo
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: showiframe
+Recommends: update-rc.d
+Source: openpli-bootlogo.bb
+Filename: openpli-bootlogo_20261226-r0.opentr1_armv7vehf-neon-vfpv4.ipk
+Size: 81644
+MD5Sum: 674bdbcc6997282faed974cef9a3c158
+SHA256sum: 09dc7547173d9bab5be9d6a4ae47d917e83a46a4fdb2ca8c7d67fbd7f522625d
+
+Package: python3-multiprocessing
+Version: 3.14.10-r0
+Description: Python multiprocessing support
+ Python is a programming language that lets you work more quickly and
+ integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: OpenTR Team
+License: PSF-2.0
+Architecture: armv7vehf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: libc6 (>= 2.43+git0+124e9adcd4), python3-core, python3-crypt, python3-ctypes, python3-io, python3-math, python3-mmap, python3-netclient, python3-pickle, python3-threading
+Source: python3_3.14.10.bb
+Filename: python3-multiprocessing_3.14.10-r0_armv7vehf-neon-vfpv4.ipk
+Size: 165504
+MD5Sum: f6590f497d9ee419deaae22666e28901
+SHA256sum: be814839ea0f063da0a85b3ec3bcb9983f5ead1d602f341580f4939f950aa618
+
+Package: python3-sqlite3
+Version: 3.14.10-r0
+Description: Python Sqlite3 database support
+ Python is a programming language that lets you work more quickly and
+ integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: OpenTR Team
+License: PSF-2.0
+Architecture: armv7vehf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: libc6 (>= 2.43+git0+124e9adcd4), libsqlite3-0 (>= 3.51.3), python3-core, python3-datetime
+Source: python3_3.14.10.bb
+Filename: python3-sqlite3_3.14.10-r0_armv7vehf-neon-vfpv4.ipk
+Size: 47524
+MD5Sum: 5e9fd37852ba84386c7da6fda5aab5a1
+SHA256sum: 2a50f2924a7d147f611da3ac67e2c854002926f1503a00f2baf0cd178c2ee2d6
+
+Package: python3-xmlrpc
+Version: 3.14.10-r0
+Description: Python XML-RPC support
+ Python is a programming language that lets you work more quickly and
+ integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: OpenTR Team
+License: PSF-2.0
+Architecture: armv7vehf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-compression, python3-core, python3-datetime, python3-email, python3-html, python3-io, python3-mime, python3-netclient, python3-netserver, python3-numbers, python3-pydoc, python3-stringold, python3-xml
+Source: python3_3.14.10.bb
+Filename: python3-xmlrpc_3.14.10-r0_armv7vehf-neon-vfpv4.ipk
+Size: 35182
+MD5Sum: c18174b2a55f2d5d11bc04ef03ba3c31
+SHA256sum: 4ace8adf2e816fca936ef7bd2183f68398b42866e3dc0a32cfa54c6e81003e42
+
+Package: python3-zoneinfo
+Version: 3.14.10-r0
+Description: IANA time zone support
+ Python is a programming language that lets you work more quickly and
+ integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: OpenTR Team
+License: PSF-2.0
+Architecture: armv7vehf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: libc6 (>= 2.43+git0+124e9adcd4), python3-core, python3-datetime
+Source: python3_3.14.10.bb
+Filename: python3-zoneinfo_3.14.10-r0_armv7vehf-neon-vfpv4.ipk
+Size: 34334
+MD5Sum: 0df7d9e2eb7663e967825923420877c0
+SHA256sum: 00e2193c9aa650dc64ea31449c1ed5f3f63960fed0b8bb50f158cb47cdbc9950
+

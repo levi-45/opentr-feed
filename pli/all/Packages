@@ -1,0 +1,305 @@
+Package: enigma2-plugin-extensions-levi45addonsmanager
+Version: 1.0-r1.opentr2
+Description: Levi45 Addons Manager for Enigma2
+ Browse and install skins, picons, softcams, plugins, and extensions
+ directly from Levi45 repositories.
+Section: extra
+Priority: optional
+Maintainer: Levi45 / OpenTR Team
+License: GPL-2.0-or-later
+Architecture: all
+OE: enigma2-plugin-extensions-levi45addonsmanager
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: enigma2, python3-core, python3-json, python3-netclient
+Source: enigma2-plugin-extensions-levi45addonsmanager_1.0.bb
+Filename: enigma2-plugin-extensions-levi45addonsmanager_1.0-r1.opentr2_all.ipk
+Size: 52574
+MD5Sum: db6ff86637e05b3a828f22309310ba8a
+SHA256sum: c34d3622f2e7263c86547e5cfd160594854ea4267b5d3053baad0d8f715f96a9
+
+Package: enigma2-plugin-extensions-levi45dmxcsa
+Version: 1.0-r1.opentr2
+Description: Levi45 DmxCsa Kernel CSA-ALT Soft Descrambler Manager
+ Manage and install kernel CSA-ALT descrambler modules across Enigma2
+ platforms.
+Section: extra
+Priority: optional
+Maintainer: Levi45 / OpenTR Team
+License: GPL-2.0-or-later
+Architecture: all
+OE: enigma2-plugin-extensions-levi45dmxcsa
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: enigma2, python3-core, python3-json, python3-netclient
+Source: enigma2-plugin-extensions-levi45dmxcsa_1.0.bb
+Filename: enigma2-plugin-extensions-levi45dmxcsa_1.0-r1.opentr2_all.ipk
+Size: 96302
+MD5Sum: 65d57adb3a37bb09a69b824b21366376
+SHA256sum: 242857cb6d85c25a450340a590deb3117d41dd8a07c3594e2769946afe3bbdc2
+
+Package: enigma2-plugin-extensions-levi45emulator
+Version: 1.5-r1.opentr2
+Description: Levi45 Emulator Installer & Manager for Enigma2
+ Download and manage Enigma2 emulator binaries and startup scripts.
+Section: extra
+Priority: optional
+Maintainer: Levi45 / OpenTR Team
+License: GPL-2.0-or-later
+Architecture: all
+OE: enigma2-plugin-extensions-levi45emulator
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: enigma2, python3-core
+Source: enigma2-plugin-extensions-levi45emulator_1.5.bb
+Filename: enigma2-plugin-extensions-levi45emulator_1.5-r1.opentr2_all.ipk
+Size: 95084
+MD5Sum: 2bdb7cb31d14bcc6d22131fc4961babf
+SHA256sum: 09e0bdb0aee5166ca41b0f95d5f07e625e436587f246fd0fe2312edc8efab982
+
+Package: enigma2-plugin-extensions-levi45freeiptv
+Version: 1.5-r1.opentr2
+Description: Levi45 Free IPTV Plugin for Enigma2
+ Fetch and organize free IPTV bouquet categories directly in Enigma2.
+Section: extra
+Priority: optional
+Maintainer: Levi45 / OpenTR Team
+License: GPL-2.0-or-later
+Architecture: all
+OE: enigma2-plugin-extensions-levi45freeiptv
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: enigma2, python3-core, python3-netclient
+Source: enigma2-plugin-extensions-levi45freeiptv_1.5.bb
+Filename: enigma2-plugin-extensions-levi45freeiptv_1.5-r1.opentr2_all.ipk
+Size: 56642
+MD5Sum: 4da5b87a6b578a5c7b0833de08ffdc78
+SHA256sum: 7aeee80315ffd71b24e332eeb9b107d8b7f93945c92e3d1345725e9ca8a8bb47
+
+Package: enigma2-plugin-extensions-levi45freeserver
+Version: 3.7-r1.opentr2
+Description: Levi45 FreeServer Plugin for Enigma2
+ FreeServer downloader and automatic cam restart utility for Enigma2.
+Section: extra
+Priority: optional
+Maintainer: Levi45 / OpenTR Team
+License: GPL-2.0-or-later
+Architecture: all
+OE: enigma2-plugin-extensions-levi45freeserver
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: enigma2, python3-core, python3-netclient
+Source: enigma2-plugin-extensions-levi45freeserver_3.7.bb
+Filename: enigma2-plugin-extensions-levi45freeserver_3.7-r1.opentr2_all.ipk
+Size: 82908
+MD5Sum: c89eb75fb29229dcb68f425cae6369c8
+SHA256sum: 0f30af11d8789afb94892ecabe3c5934955ea83367e37952d90fc42ae500e775
+
+Package: enigma2-plugin-extensions-levi45iptvproloader
+Version: 1.0-r1.opentr2
+Description: Levi45 IPTV Pro Loader & Player for Enigma2
+ All-in-One IPTV Loader & Player supporting M3U, Xtream Codes,
+ Stalker/MAC, Catch-Up, EPG, and Bouquet Builder.
+Section: extra
+Priority: optional
+Maintainer: Levi45 / OpenTR Team
+License: GPL-2.0-or-later
+Architecture: all
+OE: enigma2-plugin-extensions-levi45iptvproloader
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: enigma2, python3-core, python3-json, python3-netclient, python3-xml
+Source: enigma2-plugin-extensions-levi45iptvproloader_1.0.bb
+Filename: enigma2-plugin-extensions-levi45iptvproloader_1.0-r1.opentr2_all.ipk
+Size: 306158
+MD5Sum: 90981f5ad5f18b50b90b13caadb58855
+SHA256sum: 98d153816c704e0506767f9becf9e25c8405d694f773f3300df1f87b3c8c178b
+
+Package: enigma2-plugin-extensions-levi45multicammanager
+Version: 1.0-r1.opentr2
+Description: Levi45 MultiCam Manager for Enigma2
+ Unified softcam controller and monitor supporting OSCam, NCam, CCcam, and
+ multi-cam configurations.
+Section: extra
+Priority: optional
+Maintainer: Levi45 / OpenTR Team
+License: GPL-2.0-or-later
+Architecture: all
+OE: enigma2-plugin-extensions-levi45multicammanager
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: enigma2, python3-core
+Source: enigma2-plugin-extensions-levi45multicammanager_1.0.bb
+Filename: enigma2-plugin-extensions-levi45multicammanager_1.0-r1.opentr2_all.ipk
+Size: 51708
+MD5Sum: 189214a76abea1b9c00b447d736e5a8d
+SHA256sum: bdf950ec8bb73ec7841402acc72465faf9922751fb457017d8fb0553b7cb3509
+
+Package: enigma2-plugin-extensions-levi45setting
+Version: 2.5-r1.opentr2
+Description: Levi45 Channel Settings Updater for Enigma2
+ Download, merge, and update satellite/motor/bouquet channel lists on
+ Enigma2.
+Section: extra
+Priority: optional
+Maintainer: Levi45 / OpenTR Team
+License: GPL-2.0-or-later
+Architecture: all
+OE: enigma2-plugin-extensions-levi45setting
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: enigma2, python3-compression, python3-core, python3-netclient
+Source: enigma2-plugin-extensions-levi45setting_2.5.bb
+Filename: enigma2-plugin-extensions-levi45setting_2.5-r1.opentr2_all.ipk
+Size: 181386
+MD5Sum: 3fbbaf44c77a69e6d6298bbc6714d995
+SHA256sum: 32ce70b0924d6313972f31064c1ee2f9f50fe7e9319c4c7ab90962e54108b7b9
+
+Package: enigma2-plugin-extensions-levi45streamrelay
+Version: 1.0-r1.opentr2
+Description: Levi45 StreamRelay Helper for Enigma2
+ Configure and manage StreamRelay bouquets and settings directly from
+ Enigma2.
+Section: extra
+Priority: optional
+Maintainer: Levi45 / OpenTR Team
+License: GPL-2.0-or-later
+Architecture: all
+OE: enigma2-plugin-extensions-levi45streamrelay
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: enigma2, python3-core
+Source: enigma2-plugin-extensions-levi45streamrelay_1.0.bb
+Filename: enigma2-plugin-extensions-levi45streamrelay_1.0-r1.opentr2_all.ipk
+Size: 307414
+MD5Sum: 5ea6ef6ca941b0ac9dd94a60644aa9d3
+SHA256sum: efbb12aded5535baa535caf38f8a27a1f571f5068db309e799a5dce357be70d7
+
+Package: enigma2-plugin-extensions-levi45vpnmanager
+Version: 1.0-r3.opentr2
+Description: Levi45 VPN Manager for Enigma2
+ OpenVPN and WireGuard client manager with encrypted credential vault and
+ web setup.
+Section: extra
+Priority: optional
+Maintainer: Levi45 / OpenTR Team
+License: GPL-2.0-or-later
+Architecture: all
+OE: enigma2-plugin-extensions-levi45vpnmanager
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: enigma2, python3-core, python3-json, python3-netclient
+Recommends: openvpn, wireguard-tools
+Source: enigma2-plugin-extensions-levi45vpnmanager_1.0.bb
+Filename: enigma2-plugin-extensions-levi45vpnmanager_1.0-r3.opentr2_all.ipk
+Size: 92962
+MD5Sum: 105da50782cdb207d59ba4f52584d7b2
+SHA256sum: 113214f679accef247f68c45e3a790f7636fc4fa16344ae21287310e33a16869
+
+Package: enigma2-plugin-extensions-oaweather
+Version: 1:2.4-git165+273f3720+273f372e7f-r2.opentr2
+Description: OAWeather Plugin, Converter and Renderer (OpenTR-PLi Edition)
+ OAWeather Plugin, Converter and Renderer (OpenTR-PLi Edition).
+Section: extra
+Priority: optional
+Maintainer: jbleyel / OpenTR Team
+License: GPL-3.0-only
+Architecture: all
+OE: enigma2-plugin-extensions-oaweather
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: enigma2-tools-weatherinfo, python3-pillow, python3-requests
+Source: enigma2-plugin-extensions-oaweather.bb
+Filename: enigma2-plugin-extensions-oaweather_2.4-git165+273f3720+273f372e7f-r2.opentr2_all.ipk
+Size: 5610512
+MD5Sum: 9cad224b198056e5768d2427eaf2de2a
+SHA256sum: 5e3cf720dcf76879cce894fd0e12cd2c03ec9888f3aaf2788612db49cdff356f
+
+Package: enigma2-plugin-extensions-opentrpanel
+Version: 1:1.0-r3
+Description: OpenTR Quick Panel — Fast-Boot Control Center (Blue Button)
+ OpenTR Quick Panel — Fast-Boot Control Center (Blue Button).
+Section: extra
+Priority: optional
+Maintainer: levi-45 / OpenTR Team
+License: GPL-2.0-or-later
+Architecture: all
+OE: enigma2-plugin-extensions-opentrpanel
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: enigma2, python3-core
+Recommends: enigma2-plugin-extensions-epgimport, enigma2-plugin-extensions-epgimport-sources
+Source: enigma2-plugin-extensions-opentrpanel_1.0.bb
+Filename: enigma2-plugin-extensions-opentrpanel_1.0-r3_all.ipk
+Size: 17504
+MD5Sum: fef52250ed308537cf710230049e948e
+SHA256sum: 7d41f0b35b9d4d48088f9b289aea16e2a3f7549e128bbd154a86ca2b3ae61ba1
+
+Package: enigma2-plugin-skins-aglare
+Version: 1:9.2.0-r7
+Description: AGlare-FHD Universal Full HD Enigma2 Skin (OpenTR-PLi Edition)
+ OpenTR-AGlare v9.2.0 Universal FHD Enigma2 skin compiled natively for
+ OpenPLi screens with OpenTR logos, custom picon_default, TV-safe buttons,
+ and fast Setup Aglare.
+Section: extra
+Priority: optional
+Maintainer: levi-45 / OpenTR Team (upstream: popking159 / mnasr)
+License: GPL-2.0-or-later
+Architecture: all
+OE: enigma2-plugin-skins-aglare
+Homepage: https://github.com/levi-45/OpenTR-AGlare
+Depends: enigma2, python3-core, python3-pillow, python3-requests
+Replaces: enigma2-plugin-skins-aglare-fhd, enigma2-plugin-skins-aglare-fhd-atv, enigma2-plugin-skins-aglare-fhd-pli
+Conflicts: enigma2-plugin-skins-aglare-fhd, enigma2-plugin-skins-aglare-fhd-atv, enigma2-plugin-skins-aglare-fhd-pli
+Source: enigma2-plugin-skins-aglare_9.2.0.bb
+Filename: enigma2-plugin-skins-aglare_9.2.0-r7_all.ipk
+Size: 14649974
+MD5Sum: 574c1173560c4f9f079f9303455ae728
+SHA256sum: eabadceed1c0c9672016ea0b896ef03f08f182500da60b2a6b363efdb4173e91
+
+Package: enigma2-tools-weatherinfo
+Version: 1.0+git100+69491e40+69491e486f-r1
+Description: Weather forecast helper library (MSN Weather / OpenWeatherMap) for OAWeather
+ Weather forecast helper library (MSN Weather / OpenWeatherMap) for
+ OAWeather.
+Section: base
+Priority: optional
+Maintainer: Mr.Servo and jbleyel
+License: GPL-2.0-or-later
+Architecture: all
+OE: enigma2-tools-weatherinfo
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: python3-requests, python3-twisted-core
+Source: enigma2-tools-weatherinfo.bb
+Filename: enigma2-tools-weatherinfo_1.0+git100+69491e40+69491e486f-r1_all.ipk
+Size: 33466
+MD5Sum: 434c076cd79e6ead83d42450e24da648
+SHA256sum: 961006085196e777eba8332c5a412e03c5ecd4f8e17de48170d04c88ada1ae77
+
+Package: opentr-python3-compat
+Version: 3.14-r1.opentr1
+Description: OpenTR python3 compatibility package for 3rd-party Enigma2 plugins
+ Provides virtual python3 dependency using installed python3-core so
+ plugins like EStalker, XStreamity, and BouquetMakerXtream install
+ cleanly.
+Section: base
+Priority: optional
+Maintainer: OpenTR Team
+License: MIT
+Architecture: all
+OE: opentr-python3-compat
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: python3-core
+Provides: python3
+Source: opentr-python3-compat_3.14.bb
+Filename: opentr-python3-compat_3.14-r1.opentr1_all.ipk
+Size: 640
+MD5Sum: 3dbc777d9f3d38194febc2e91154c9ea
+SHA256sum: c55ac2dfbce2e4bc4c7646f90ba8af6a8aed3f030225c98a717ef75f8e487370
+
+Package: packagegroup-opentr-levi45
+Version: 1.0-r3
+Description: OpenTR Levi45 Extensions & Utilities Package Group
+ OpenTR Levi45 Extensions & Utilities Package Group.
+Section: base
+Priority: optional
+Maintainer: OpenTR Team
+License: MIT
+Architecture: all
+OE: packagegroup-opentr-levi45
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: enigma2-plugin-extensions-levi45addonsmanager, enigma2-plugin-extensions-levi45dmxcsa, enigma2-plugin-extensions-levi45emulator, enigma2-plugin-extensions-levi45freeiptv, enigma2-plugin-extensions-levi45freeserver, enigma2-plugin-extensions-levi45iptvproloader, enigma2-plugin-extensions-levi45multicammanager, enigma2-plugin-extensions-levi45setting, enigma2-plugin-extensions-levi45streamrelay, enigma2-plugin-extensions-levi45vpnmanager, python3-core
+Source: packagegroup-opentr-levi45.bb
+Filename: packagegroup-opentr-levi45_1.0-r3_all.ipk
+Size: 640
+MD5Sum: a4635387ea53ed8c569d6760372c933f
+SHA256sum: e2a573996f4426af21e226e9d857a4cf09ed503f5464e092d6c4d5a38a196424
+

@@ -1,0 +1,116 @@
+Package: enigma2-plugin-extensions-epgimport
+Version: 1:1.0+git284+2ca67a40+2ca67a42aa-r0.opentr1
+Description: enigma2-plugin-extensions-epgimport version 1.0+git-r0.opentr1
+ Imports XMLTV and epg.dat files into the EPG cache of enigma2
+Section: base
+Priority: optional
+Maintainer: OpenPLi team
+License: GPL-2.0-only
+Architecture: cortexa7hf-vfp
+OE: enigma2-plugin-extensions-epgimport
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: libc6 (>= 2.43+git0+124e9adcd4), python3-compression, python3-core, python3-pkgutil, python3-pyopenssl, python3-service-identity, python3-shell, python3-six, python3-treq
+Recommends: enigma2-plugin-extensions-epgimport-sources
+Replaces: enigma2-plugin-extensions-xmltvimport
+Conflicts: enigma2-plugin-extensions-xmltvimport
+Source: enigma2-plugin-extensions-epgimport.bb
+Filename: enigma2-plugin-extensions-epgimport_1.0+git284+2ca67a40+2ca67a42aa-r0.opentr1_cortexa7hf-vfp.ipk
+Size: 123286
+MD5Sum: 362b7f2b415b9b4164ac3acadbd088b0
+SHA256sum: 21d60700cf8922360737fc531f4ee5208da1e5261e23d2ded52219ca262e513e
+
+Package: openpli-bootlogo
+Version: 1:20261226-r0.opentr1
+Description: openpli-bootlogo version 1.0-r0.opentr1
+ OpenPLi bootlogo
+Section: base
+Priority: required
+Maintainer: PLi team
+License: CC-BY-NC-ND-4.0
+Architecture: cortexa7hf-vfp
+OE: openpli-bootlogo
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: showiframe
+Recommends: update-rc.d
+Source: openpli-bootlogo.bb
+Filename: openpli-bootlogo_20261226-r0.opentr1_cortexa7hf-vfp.ipk
+Size: 81640
+MD5Sum: 37b0e12d2a678c98d9b13248d956654d
+SHA256sum: 0d48899b6efec3774226c51c37b59c7795600bd865690d3b1d13c9527b1f4916
+
+Package: python3-multiprocessing
+Version: 3.14.10-r0
+Description: Python multiprocessing support
+ Python is a programming language that lets you work more quickly and
+ integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: OpenTR Team
+License: PSF-2.0
+Architecture: cortexa7hf-vfp
+OE: python3
+Homepage: http://www.python.org
+Depends: libc6 (>= 2.43+git0+124e9adcd4), python3-core, python3-crypt, python3-ctypes, python3-io, python3-math, python3-mmap, python3-netclient, python3-pickle, python3-threading
+Source: python3_3.14.10.bb
+Filename: python3-multiprocessing_3.14.10-r0_cortexa7hf-vfp.ipk
+Size: 165526
+MD5Sum: 0469b4b9573ddad9f9d5d4c2ae5d3d02
+SHA256sum: 586b7a1ed909e53f7ddb23014c7e4810c273e539ce2773c04f912e94045b168d
+
+Package: python3-sqlite3
+Version: 3.14.10-r0
+Description: Python Sqlite3 database support
+ Python is a programming language that lets you work more quickly and
+ integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: OpenTR Team
+License: PSF-2.0
+Architecture: cortexa7hf-vfp
+OE: python3
+Homepage: http://www.python.org
+Depends: libc6 (>= 2.43+git0+124e9adcd4), libsqlite3-0 (>= 3.51.3), python3-core, python3-datetime
+Source: python3_3.14.10.bb
+Filename: python3-sqlite3_3.14.10-r0_cortexa7hf-vfp.ipk
+Size: 47642
+MD5Sum: cc243dcc5f3cd1715d31d923485f7ff5
+SHA256sum: 319602dff4ed02106ab647ad5ffe4fa5325a60c24180c475f27987614c8a8f1a
+
+Package: python3-xmlrpc
+Version: 3.14.10-r0
+Description: Python XML-RPC support
+ Python is a programming language that lets you work more quickly and
+ integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: OpenTR Team
+License: PSF-2.0
+Architecture: cortexa7hf-vfp
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-compression, python3-core, python3-datetime, python3-email, python3-html, python3-io, python3-mime, python3-netclient, python3-netserver, python3-numbers, python3-pydoc, python3-stringold, python3-xml
+Source: python3_3.14.10.bb
+Filename: python3-xmlrpc_3.14.10-r0_cortexa7hf-vfp.ipk
+Size: 35178
+MD5Sum: b86fd306918793111c5e408a56f0fa3e
+SHA256sum: 047781212ed857820869af407ca862b633f31b9db571659ff05739c25ff4e45b
+
+Package: python3-zoneinfo
+Version: 3.14.10-r0
+Description: IANA time zone support
+ Python is a programming language that lets you work more quickly and
+ integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: OpenTR Team
+License: PSF-2.0
+Architecture: cortexa7hf-vfp
+OE: python3
+Homepage: http://www.python.org
+Depends: libc6 (>= 2.43+git0+124e9adcd4), python3-core, python3-datetime
+Source: python3_3.14.10.bb
+Filename: python3-zoneinfo_3.14.10-r0_cortexa7hf-vfp.ipk
+Size: 34420
+MD5Sum: 75de651e0a74c663f6040daab45228e8
+SHA256sum: fad9c8a920dc7e7c08dd245b50241077bdce237f1519e692a466484a96b5d044
+

@@ -1,0 +1,36 @@
+Package: opentr-bootlogo
+Version: 1.0.0-r3
+Description: OpenTR bootlogo and splash screens
+ OpenTR bootlogo and splash screens.
+Section: base
+Priority: required
+Maintainer: OpenTR Team
+License: GPL-2.0-or-later
+Architecture: vusolo4k
+OE: opentr-bootlogo
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: showiframe
+Recommends: update-rc.d
+Source: opentr-bootlogo.bb
+Filename: opentr-bootlogo_1.0.0-r3_vusolo4k.ipk
+Size: 105190
+MD5Sum: 335a2441b7e70e0a51c2a2079dd90b64
+SHA256sum: bfed9d3334ef61b86204b1585a26d241781ddda8038d0181b6e0cfc9038d5e23
+
+Package: opentr-version-info
+Version: 1.0.0-20261222
+Description: OpenTR version and release metadata
+ OpenTR version and release metadata.
+Section: base
+Priority: required
+Maintainer: OpenTR Team
+License: GPL-2.0-or-later
+Architecture: vusolo4k
+OE: opentr-version-info
+Homepage: https://github.com/levi-45/opentr-oe-core
+Source: opentr-version-info.bb
+Filename: opentr-version-info_1.0.0-20261222_vusolo4k.ipk
+Size: 1292
+MD5Sum: 219932a9b5499172322cd378b8297a3a
+SHA256sum: b2707af520e3f58acd11c4c986ed0febc0903a2b159b0f4cfdc961cd7ff134fe
+
