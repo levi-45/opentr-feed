@@ -1,0 +1,97 @@
+Package: dmxcsa
+Version: 1:1.0+git324+bfcc39c0+bfcc39c6d2-r0.opentr1
+Description: dmxcsa - in-kernel CSA-ALT descrambler
+ The dmxcsa kernel module, built natively against the receiver's OpenTR
+ kernel, and the init script that loads it at boot.
+Section: kernel/modules
+Priority: optional
+Maintainer: OpenTR Team
+License: GPL-2.0-or-later
+Architecture: dual
+OE: dmxcsa
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: kernel-module-dmxcsa-4.4.35
+Recommends: update-rc.d
+Source: dmxcsa_git.bb
+Filename: dmxcsa_1.0+git324+bfcc39c0+bfcc39c6d2-r0.opentr1_dual.ipk
+Size: 1146
+MD5Sum: d434cbb1bff4b859e819f94e247afadd
+SHA256sum: fabad337c18ddde218986d4de5193876055ae09333ca6f0816d2121b8cdfea07
+
+Package: enigma2-plugin-systemplugins-hdmicec
+Version: 1:3.14+git22276+00931ee0+00931eec84-r0.opentr23
+Description: systemplugins-hdmicec
+ systemplugins-hdmicec
+Section: base
+Priority: optional
+Maintainer: OpenPLi team <info@openpli.org>
+License: GPL-2.0-only
+Architecture: dual
+OE: enigma2
+Homepage: https://github.com/levi-45/opentr-oe-core
+Source: enigma2.bb
+Filename: enigma2-plugin-systemplugins-hdmicec_3.14+git22276+00931ee0+00931eec84-r0.opentr23_dual.ipk
+Size: 7578
+MD5Sum: 111aa9813308f15c7defdc5025e3a7e4
+SHA256sum: 08f81a8b39e1303ebcb180c944366ef237007dede8def327497f5d3256d1d8e8
+
+Package: enigma2-plugin-systemplugins-videomode
+Version: 1:3.14+git22276+00931ee0+00931eec84-r0.opentr23
+Description: systemplugins-videomode
+ systemplugins-videomodeselects advanced video modes
+Section: base
+Priority: optional
+Maintainer: OpenPLi team <info@openpli.org>
+License: GPL-2.0-only
+Architecture: dual
+OE: enigma2
+Homepage: https://github.com/levi-45/opentr-oe-core
+Source: enigma2.bb
+Filename: enigma2-plugin-systemplugins-videomode_3.14+git22276+00931ee0+00931eec84-r0.opentr23_dual.ipk
+Size: 73780
+MD5Sum: 678b45aa2aa7d9da862269fe7ba149ad
+SHA256sum: 51a0c840713eb1dcddfae6da0ec6a2be62ff752250e228deb2e0f8ca3a0f32f5
+
+Package: enigma2
+Version: 1:3.14+git22276+00931ee0+00931eec84-r0.opentr23
+Description: GUI frontend for Open Source Linux based receivers
+ Enigma2 is a framebuffer based frontend for DVB functions on Linux settop
+ boxes
+Section: base
+Priority: optional
+Maintainer: OpenPLi team <info@openpli.org>
+License: GPL-2.0-only
+Architecture: dual
+OE: enigma2
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: alsa-conf, enigma-info, enigma2-fonts, ethtool, font-valis-enigma, glibc-gconv-cp1250, glibc-gconv-iso8859-15, libavahi-client3 (>= 0.8), libavahi-common3 (>= 0.8), libc6 (>= 2.43+git0+124e9adcd4), libcrypt2 (>= 4.5.2), libcrypto3 (>= 3.5.9), libdreamdvd0 (>= 1.0+git217+02a0e7c0+02a0e7cb0c), libdvbsi++1 (>= 0.3.9+git130+f3c40ea0+f3c40ea6da), libfreetype6 (>= 2.14.3), libfribidi0 (>= 1.0.16), libgcc1 (>= 15.3.0), libgif7 (>= 6.1.2), libglib-2.0-0 (>= 2.88.4), libgomp1 (>= 15.3.0), libjpeg62 (>= 3.1.3), libpng16-16 (>= 1.6.59), libpython3.14-1.0 (>= 3.14.10), libsigc-3.0-0 (>= 3.6.0), libssl3 (>= 3.5.9), libstdc++6 (>= 15.3.0), libtuxtxt0 (>= 2.0+git82+14027950+1402795d66), libtuxtxt32bpp0 (>= 2.0+git82+14027950+1402795d66), libudfread0 (>= 1.1.2-git108+b3e69360+b3e6936a23), libxml2 (>= 2.15.4), python3-codecs, python3-core, python3-crypt, python3-fcntl, python3-logging, python3-mmap, python3-netclient, python3-netifaces, python3-netserver, python3-numbers, python3-pickle, python3-shell, python3-threading, python3-twisted-core, python3-twisted-web, python3-urllib3, python3-xml, python3-zopeinterface
+Recommends: enigma2-plugin-skins-aglare, glibc-gconv-utf-16, hotplug-e2-helper, libdvdcss, ofgwrite, virtual-enigma2-mediaservice
+Replaces: enigma2-plugin-pli-softcamsetup, enigma2-plugin-systemplugins-skinselector, enigma2-plugin-systemplugins-systemtime
+Conflicts: enigma2-plugin-pli-softcamsetup, enigma2-plugin-systemplugins-skinselector, enigma2-plugin-systemplugins-systemtime
+Source: enigma2.bb
+Filename: enigma2_3.14+git22276+00931ee0+00931eec84-r0.opentr23_dual.ipk
+Size: 8623646
+MD5Sum: 0ffa3025480e798ffc59955f3d03a5b8
+SHA256sum: 7a530b762434a48fa464d9a26c4254c29567e72e286aabd7c6f6ee6c1d640625
+
+Package: kernel-module-dmxcsa-4.4.35
+Version: 1:1.0+git324+bfcc39c0+bfcc39c6d2-r0.opentr1
+Description: dmxcsa kernel module
+ dmxcsa kernel module; DVB demux support
+Section: kernel/modules
+Priority: optional
+Maintainer: OpenTR Team
+License: GPL-2.0-or-later
+Architecture: dual
+OE: dmxcsa
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: kernel-4.4.35
+Provides: kernel-module-dmxcsa
+Replaces: kernel-module-dmxcsa
+Conflicts: kernel-module-dmxcsa
+Source: dmxcsa_git.bb
+Filename: kernel-module-dmxcsa-4.4.35_1.0+git324+bfcc39c0+bfcc39c6d2-r0.opentr1_dual.ipk
+Size: 134608
+MD5Sum: af1ca3b45ccf0c79b8a64fe2cfb533d1
+SHA256sum: 152de88231729894fc27be2b8747c480a9811b08a973fb6b8bf834e32f85e543
+

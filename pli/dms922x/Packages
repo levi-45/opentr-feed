@@ -1,0 +1,155 @@
+Package: aio-grab
+Version: 1:2.0+git153+769e43a-r0.opentr1
+Description: aio-grab version 2.0+git-r0.opentr1
+ AiO screenshot grabber
+Section: base
+Priority: optional
+Maintainer: PLi team
+License: GPL-2.0-only
+Architecture: dms922x
+OE: aio-grab
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: libc6 (>= 2.43+git0+124e9adcd4), libgomp1 (>= 15.3.0), libjpeg62 (>= 3.1.3), libpng16-16 (>= 1.6.59)
+Source: aio-grab.bb
+Filename: aio-grab_2.0+git153+769e43a-r0.opentr1_dms922x.ipk
+Size: 40950
+MD5Sum: b4fa4c9084369657255ac9febda0dddb
+SHA256sum: 2bd9e7da566e065f2675b30ceaa8e4e402876f1e52ee854c26beef681ec570fb
+
+Package: dmxcsa
+Version: 1:1.0+git324+bfcc39c0+bfcc39c6d2-r0.opentr1
+Description: dmxcsa - in-kernel CSA-ALT descrambler
+ The dmxcsa kernel module, built natively against the receiver's OpenTR
+ kernel, and the init script that loads it at boot.
+Section: kernel/modules
+Priority: optional
+Maintainer: OpenTR Team
+License: GPL-2.0-or-later
+Architecture: dms922x
+OE: dmxcsa
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: kernel-module-dmxcsa-4.9
+Recommends: update-rc.d
+Source: dmxcsa_git.bb
+Filename: dmxcsa_1.0+git324+bfcc39c0+bfcc39c6d2-r0.opentr1_dms922x.ipk
+Size: 1148
+MD5Sum: ee26a910c9dfe01e4eef869b9986d5dc
+SHA256sum: 155143cfd6b94ede08192737110465ee53593cc86b31f663d7ef13e81ffe24f1
+
+Package: enigma2-plugin-systemplugins-hdmicec
+Version: 1:3.14+git22276+00931ee0+00931eec84-r0.opentr23
+Description: systemplugins-hdmicec
+ systemplugins-hdmicec
+Section: base
+Priority: optional
+Maintainer: OpenPLi team <info@openpli.org>
+License: GPL-2.0-only
+Architecture: dms922x
+OE: enigma2
+Homepage: https://github.com/levi-45/opentr-oe-core
+Source: enigma2.bb
+Filename: enigma2-plugin-systemplugins-hdmicec_3.14+git22276+00931ee0+00931eec84-r0.opentr23_dms922x.ipk
+Size: 7582
+MD5Sum: 8f3336204b072f25e9b1b032ab9f0beb
+SHA256sum: 9f8912719ea1cda5e1579a715881f7f0a7205cd7e2aa5c9fca53bbc553b31613
+
+Package: enigma2-plugin-systemplugins-videomode
+Version: 1:3.14+git22276+00931ee0+00931eec84-r0.opentr23
+Description: systemplugins-videomode
+ systemplugins-videomodeselects advanced video modes
+Section: base
+Priority: optional
+Maintainer: OpenPLi team <info@openpli.org>
+License: GPL-2.0-only
+Architecture: dms922x
+OE: enigma2
+Homepage: https://github.com/levi-45/opentr-oe-core
+Source: enigma2.bb
+Filename: enigma2-plugin-systemplugins-videomode_3.14+git22276+00931ee0+00931eec84-r0.opentr23_dms922x.ipk
+Size: 73782
+MD5Sum: 3901352e84b917b3620c6dd7e9980bd9
+SHA256sum: 379bc7fa56efeeea88b0c31ca534142301861625e4245b07af9e96bd464e3538
+
+Package: enigma2
+Version: 1:3.14+git22276+00931ee0+00931eec84-r0.opentr23
+Description: GUI frontend for Open Source Linux based receivers
+ Enigma2 is a framebuffer based frontend for DVB functions on Linux settop
+ boxes
+Section: base
+Priority: optional
+Maintainer: OpenPLi team <info@openpli.org>
+License: GPL-2.0-only
+Architecture: dms922x
+OE: enigma2
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: alsa-conf, enigma-info, enigma2-fonts, enigma2-plugin-systemplugins-hdmicec (>= 1:3.14+git22276+00931ee0+00931eec84-r0.opentr23), ethtool, font-valis-enigma, glibc-gconv-cp1250, glibc-gconv-iso8859-15, libasound2 (>= 1.2.15.3), libavahi-client3 (>= 0.8), libavahi-common3 (>= 0.8), libc6 (>= 2.43+git0+124e9adcd4), libcrypt2 (>= 4.5.2), libcrypto3 (>= 3.5.9), libdreamdvd0 (>= 1.0+git217+02a0e7c0+02a0e7cb0c), libdvbsi++1 (>= 0.3.9+git130+f3c40ea0+f3c40ea6da), libfreetype6 (>= 2.14.3), libfribidi0 (>= 1.0.16), libgif7 (>= 6.1.2), libglib-2.0-0 (>= 2.88.4), libgomp1 (>= 15.3.0), libjpeg62 (>= 3.1.3), libpng16-16 (>= 1.6.59), libpython3.14-1.0 (>= 3.14.10), libsigc-3.0-0 (>= 3.6.0), libssl3 (>= 3.5.9), libstdc++6 (>= 15.3.0), libtuxtxt0 (>= 2.0+git82+14027950+1402795d66), libtuxtxt32bpp0 (>= 2.0+git82+14027950+1402795d66), libudfread0 (>= 1.1.2-git108+b3e69360+b3e6936a23), libxml2 (>= 2.15.4), python3-codecs, python3-core, python3-crypt, python3-fcntl, python3-logging, python3-mmap, python3-netclient, python3-netifaces, python3-netserver, python3-numbers, python3-pickle, python3-shell, python3-threading, python3-twisted-core, python3-twisted-web, python3-urllib3, python3-xml, python3-zopeinterface
+Recommends: enigma2-plugin-skins-aglare, glibc-gconv-utf-16, hotplug-e2-helper, libdvdcss, ofgwrite, virtual-enigma2-mediaservice
+Replaces: enigma2-plugin-pli-softcamsetup, enigma2-plugin-systemplugins-skinselector, enigma2-plugin-systemplugins-systemtime
+Conflicts: enigma2-plugin-pli-softcamsetup, enigma2-plugin-systemplugins-skinselector, enigma2-plugin-systemplugins-systemtime
+Source: enigma2.bb
+Filename: enigma2_3.14+git22276+00931ee0+00931eec84-r0.opentr23_dms922x.ipk
+Size: 8666388
+MD5Sum: 5c45dda62a93115d34bba04778a5cfeb
+SHA256sum: ec6a80645da2885c58081fa1f14b09c0db20e4710ca5cf1d30d82b181c108c64
+
+Package: exteplayer3
+Version: 1:188+git811+c3588fc0+c3588fcc72-r0.opentr1
+Description: exteplayer3 - media player for E2 (Dreambox One/Two DreamNextGen edition)
+ Core of movie player for E2 based on libeplayer using FFmpeg with
+ DreamNextGen VIDEO_SET_FRAME + dreamaudio0 support
+Section: multimedia
+Priority: optional
+Maintainer: OpenTR Team
+License: GPL-2.0-only
+Architecture: dms922x
+OE: exteplayer3
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: ffmpeg, libavcodec62 (>= 8.0.3), libavformat62 (>= 8.0.3), libavutil60 (>= 8.0.3), libc6 (>= 2.43+git0+124e9adcd4), libswresample6 (>= 8.0.3), libswscale9 (>= 8.0.3)
+Source: exteplayer3_188.bb
+Filename: exteplayer3_188+git811+c3588fc0+c3588fcc72-r0.opentr1_dms922x.ipk
+Size: 248540
+MD5Sum: 89881ecab4a42975b92911396e8689be
+SHA256sum: 7b3a9cc6148960e335467a732c065e82bf23b41d922ffd561bdad929a1e0fd4c
+
+Package: gstreamer1.0-plugin-dvbmediasink
+Version: 1:1.0+git280+4f261020+4f2610262d-r0.opentr1
+Description: gstreamer1.0-plugin-dvbmediasink version 1.0+git-r0.opentr1
+ gstreamer dvbmediasink plugin
+Section: multimedia
+Priority: optional
+Maintainer: OpenTR Team
+License: GPL-2.0-only
+Architecture: dms922x
+OE: gstreamer1.0-plugin-dvbmediasink
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: gstreamer1.0 (>= 1.28.9), libc6 (>= 2.43+git0+124e9adcd4), libglib-2.0-0 (>= 2.88.4), libgstvideo-1.0-0 (>= 1.28.9)
+Provides: gst-plugin-dvbmediasink, virtual-gstreamer1.0-dvbmediasink
+Replaces: gst-plugin-dvbmediasink
+Conflicts: gst-plugin-dvbmediasink
+Source: gstreamer1.0-plugin-dvbmediasink.bb
+Filename: gstreamer1.0-plugin-dvbmediasink_1.0+git280+4f261020+4f2610262d-r0.opentr1_dms922x.ipk
+Size: 106046
+MD5Sum: c9ddee62b7d696b3fc96b6dd2a138cb9
+SHA256sum: 9f543b8eab384b351b0541467c878a0d1dfab18f91515f6bec56583822d6147d
+
+Package: kernel-module-dmxcsa-4.9
+Version: 1:1.0+git324+bfcc39c0+bfcc39c6d2-r0.opentr1
+Description: dmxcsa kernel module
+ dmxcsa kernel module; DVB demux support
+Section: kernel/modules
+Priority: optional
+Maintainer: OpenTR Team
+License: GPL-2.0-or-later
+Architecture: dms922x
+OE: dmxcsa
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: kernel-4.9
+Provides: kernel-module-dmxcsa
+Replaces: kernel-module-dmxcsa
+Conflicts: kernel-module-dmxcsa
+Source: dmxcsa_git.bb
+Filename: kernel-module-dmxcsa-4.9_1.0+git324+bfcc39c0+bfcc39c6d2-r0.opentr1_dms922x.ipk
+Size: 119884
+MD5Sum: 3647c65c818e157f0893880f43d97b3e
+SHA256sum: 5082177d0ac4db63169337514afb4c099de20a5ef315791419ed1f62fc6cd62c
+

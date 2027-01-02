@@ -1,0 +1,18 @@
+Package: enigma2-plugin-extensions-oaweather
+Version: 1:2.4-git165+273f3720+273f372e7f-r0.opentr2
+Description: OAWeather Converter and Renderer to display Weather in Skin.
+ OAWeather Converter and Renderer to display Weather in Skin..
+Section: extra
+Priority: optional
+Maintainer: jbleyel
+License: GPL-3.0-only
+Architecture: cortexa15hf-neon-vfpv4
+OE: enigma2-plugin-extensions-oaweather
+Homepage: https://github.com/levi-45/opentr-oe-core
+Depends: enigma2-tools-weatherinfo
+Source: enigma2-plugin-extensions-oaweather.bb
+Filename: enigma2-plugin-extensions-oaweather_2.4-git165+273f3720+273f372e7f-r0.opentr2_cortexa15hf-neon-vfpv4.ipk
+Size: 5610344
+MD5Sum: 416e6c951472c84ab156112440d9c50a
+SHA256sum: 39987430c544e3d872b2d454122e22816e3618f7bd0a15b2d9afb989c2e3a43d
+
